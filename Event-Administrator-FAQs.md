@@ -6,9 +6,8 @@ The administrator has the highest power and controls the platform through the in
 - `User Panel` -> `Manage Events` -> `Create Event`
 - Event name restrictions?
 
-## Add manager to event
+## Add manager to event [Pictorial Ver](https://github.com/KenLSM/STePSDocs/wiki/Admin-Adding-Managers)
 - `User Panel` -> `Manage Events` -> `Select Event/Configure Manager` -> `Invite Manager`
 - Existing managers will be asked to their existing accounts in the system
 - New managers will be provided with a new account
 
-## Modify manager to event
