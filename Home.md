@@ -1,7 +1,20 @@
-Welcome to the STePSDocs wiki!
+## Welcome to the STEPSweb wiki!
 
-### Backend Architecture
-- Fronted by load balancer, splits between s2 and s3
-- DB: Running Mongo on server 1
-- Servers: API/WEB on server 2/3
-- Test DB: Running Mongo on server 4
+#### Your user account
+* Customizing your profile
+  * About your profile
+  * Editing your profile details
+
+#### Exhibitors
+* Editing project information
+
+#### Instructors
+*
+
+#### Managers
+*
+
+#### Administrators
+* [What is an administrator](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator)
+  * [Creating new event](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator#creating-new-event)
+  * [Adding new managers to event](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator#adding-new-managers-to-event-pictorial-ver)
