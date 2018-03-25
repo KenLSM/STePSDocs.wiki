@@ -16,5 +16,5 @@
 
 #### Administrators
 * [What is an administrator](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator)
-  * [Creating new event](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator#creating-new-event)
-  * [Adding new managers to event](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator#adding-new-managers-to-event-pictorial-ver)
+  * [Creating a new event](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator#creating-a-new-event)
+  * [Adding new managers to an event](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator#adding-new-managers-to-an-event)
