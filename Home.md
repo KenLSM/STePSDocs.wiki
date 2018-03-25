@@ -1,9 +1,9 @@
 ## Welcome to the STEPSweb wiki!
 
 #### Your user account
-* Customizing your profile
-  * About your profile
-  * Editing your profile details
+* [Customizing your profile](https://github.com/KenLSM/STePSDocs/wiki/Customizing-your-profile)
+  * [About your profile](https://github.com/KenLSM/STePSDocs/wiki/Customizing-your-profile#about-your-profile)
+  * [Accessing your profile settings](https://github.com/KenLSM/STePSDocs/wiki/Customizing-your-profile#accessing-your-profile-settings)
 
 #### Exhibitors
 * Editing project information
