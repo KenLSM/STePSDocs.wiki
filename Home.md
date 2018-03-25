@@ -1,4 +1,6 @@
 ## Welcome to the STEPSweb wiki!
+The basics of getting your project up and sometimes, you just need a little help.
+
 
 #### Your user account
 * [Customizing your profile](https://github.com/KenLSM/STePSDocs/wiki/Customizing-your-profile)
