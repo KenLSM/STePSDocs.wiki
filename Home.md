@@ -6,13 +6,8 @@
   * [Accessing your profile settings](https://github.com/KenLSM/STePSDocs/wiki/Customizing-your-profile#accessing-your-profile-settings)
 
 #### Exhibitors
-* Editing project information
+* [Managing your project information](https://github.com/KenLSM/STePSDocs/wiki/Managing-your-project-information)
 
-#### Instructors
-*
-
-#### Managers
-*
 
 #### Administrators
 * [What is an administrator](https://github.com/KenLSM/STePSDocs/wiki/What-is-an-Administrator)
