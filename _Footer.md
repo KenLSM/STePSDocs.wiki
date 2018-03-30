@@ -1,1 +1,1 @@
-Found a bug or have ideas to help us improve? Help us make an [issue](https://github.com/KenLSM/STePSDocs/issues)!
+Found a bug or have ideas to help us improve? Make an [issue](https://github.com/KenLSM/STePSDocs/issues)!
